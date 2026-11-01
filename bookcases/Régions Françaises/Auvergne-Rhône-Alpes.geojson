@@ -6,6 +6,248 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.845466,
+          46.329448
+        ]
+      },
+      "properties": {
+        "title": "place de l'église",
+        "lat": "46.3294482",
+        "lon": "2.8454664",
+        "type": "BSB",
+        "observation": "devant la supérette",
+        "picture": "https://delivrez.fr/public/posts/img.6ae36f9a3b068.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.192969,
+          45.972662
+        ]
+      },
+      "properties": {
+        "title": "Grande Rue - Persignat",
+        "lat": "45.9726621",
+        "lon": "3.1929694",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ae34ac80e052.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.160542,
+          45.966095
+        ]
+      },
+      "properties": {
+        "title": "boîte à livres",
+        "lat": "45.9660948",
+        "lon": "3.1605422",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ae384408ea8f.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.166996,
+          45.976732
+        ]
+      },
+      "properties": {
+        "title": "Place de l'Église",
+        "lat": "45.9767325",
+        "lon": "3.1669962",
+        "type": "BSB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.506667,
+          45.998479
+        ]
+      },
+      "properties": {
+        "title": "Place de la Mairie",
+        "lat": "45.9984786",
+        "lon": "3.5066668",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ade0c4a37af4.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.804835,
+          45.56117
+        ]
+      },
+      "properties": {
+        "title": "Rue du Prin",
+        "lat": "45.56117",
+        "lon": "4.8048347",
+        "type": "BSB",
+        "observation": "devant l'école",
+        "picture": "https://delivrez.fr/public/posts/img.6ae04d2c64268.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.492638,
+          45.962644
+        ]
+      },
+      "properties": {
+        "title": "Rue Gambetta",
+        "lat": "45.9626443",
+        "lon": "3.4926377",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ade1a8bc9274.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.473566,
+          45.964319
+        ]
+      },
+      "properties": {
+        "title": "Rue Gambetta",
+        "lat": "45.9643194",
+        "lon": "3.473566",
+        "type": "BSB",
+        "observation": "entrée du parc",
+        "picture": "https://delivrez.fr/public/posts/img.6ade17f70cc66.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.446791,
+          45.973765
+        ]
+      },
+      "properties": {
+        "title": "Rue Emile Zola",
+        "lat": "45.9737645",
+        "lon": "3.4467915",
+        "type": "BSB",
+        "observation": "en face de la mairie"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.008418,
+          45.536622
+        ]
+      },
+      "properties": {
+        "title": "boite",
+        "lat": "45.5366223",
+        "lon": "3.0084179",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acf35be7a9eb.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.809883,
+          45.488323
+        ]
+      },
+      "properties": {
+        "title": "Boulevard des Allées",
+        "lat": "45.4883227",
+        "lon": "4.8098832",
+        "type": "BSB",
+        "observation": "dans le jardin d'enfants",
+        "picture": "https://delivrez.fr/public/posts/img.6ac67a0c0af67.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.43277,
+          46.464404
+        ]
+      },
+      "properties": {
+        "title": "Grand' Rue",
+        "lat": "46.4644043",
+        "lon": "3.4327697",
+        "type": "BSB",
+        "observation": "sous porche près de l'église",
+        "picture": "https://delivrez.fr/public/posts/img.6ac26473b5ed3.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.594054,
+          46.379126
+        ]
+      },
+      "properties": {
+        "title": "Rue du Château",
+        "lat": "46.3791265",
+        "lon": "3.594054",
+        "type": "BSB",
+        "observation": "centre social"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.520463,
+          46.405298
+        ]
+      },
+      "properties": {
+        "title": "Route de Jaligny-sur-Besbre",
+        "lat": "46.4052981",
+        "lon": "3.5204633",
+        "type": "BSB",
+        "observation": "en face mairie"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.742008,
           45.200845
         ]

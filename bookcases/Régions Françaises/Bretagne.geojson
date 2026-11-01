@@ -6,6 +6,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -2.495305,
+          48.396572
+        ]
+      },
+      "properties": {
+        "title": "D14",
+        "lat": "48.396572",
+        "lon": "-2.495305",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ace5a26be4e6.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.671732,
           48.110726
         ]

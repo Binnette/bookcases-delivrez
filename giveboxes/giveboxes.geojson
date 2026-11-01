@@ -6,6 +6,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.67666,
+          45.420262
+        ]
+      },
+      "properties": {
+        "title": "Rue de la Barge",
+        "lat": "45.4202622",
+        "lon": "4.6766601",
+        "type": "DSB",
+        "observation": "objets + livres",
+        "picture": "https://delivrez.fr/public/posts/img.6adf43b91953f.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.823433,
           47.501397
         ]

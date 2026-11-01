@@ -6,6 +6,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.389603,
+          48.873739
+        ]
+      },
+      "properties": {
+        "title": "Rue des Rigoles",
+        "lat": "48.8737385",
+        "lon": "2.3896032",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ae21e13ed9a9.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.910166,
+          48.85664
+        ]
+      },
+      "properties": {
+        "title": "au bord de l'eau",
+        "lat": "48.8566401",
+        "lon": "2.9101662",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ad63b3d1c6da.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.035795,
+          48.779756
+        ]
+      },
+      "properties": {
+        "title": "Place André Malraux",
+        "lat": "48.779756",
+        "lon": "2.0357954",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acf54a704cbd.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.518315,
+          49.002944
+        ]
+      },
+      "properties": {
+        "title": "Avenue Charles de Gaulle",
+        "lat": "49.0029441",
+        "lon": "2.5183154",
+        "type": "BSB",
+        "observation": "Parking Mairie",
+        "picture": "https://delivrez.fr/public/posts/img.6ac37be8343a7.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.469256,
           48.721997
         ]
@@ -633,23 +702,6 @@
         "lon": "2.4395828",
         "type": "BSB",
         "picture": "https://delivrez.fr/public/posts/img.69f5ef8a350d3.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.431554,
-          48.697205
-        ]
-      },
-      "properties": {
-        "title": "Place Anatole France",
-        "lat": "48.6972052",
-        "lon": "2.4315544",
-        "type": "BSB",
-        "picture": "https://delivrez.fr/public/posts/img.69f5edcd03cf3.png"
       }
     },
     {

@@ -6,6 +6,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.695233,
+          43.167808
+        ]
+      },
+      "properties": {
+        "title": "Route de la Madrague",
+        "lat": "43.1678081",
+        "lon": "5.695233",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6adb3f5b31af4.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.874009,
+          44.159955
+        ]
+      },
+      "properties": {
+        "title": "Lotissement des Cantarelles",
+        "lat": "44.1599549",
+        "lon": "4.8740085",
+        "type": "BSB",
+        "observation": "Boite recto-verso",
+        "picture": "https://delivrez.fr/public/posts/img.6adca8f277cea.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.874572,
+          44.163457
+        ]
+      },
+      "properties": {
+        "title": "Avenue du Mont Ventoux",
+        "lat": "44.1634565",
+        "lon": "4.8745722",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6adca6c2e3de1.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.007714,
           44.094206
         ]

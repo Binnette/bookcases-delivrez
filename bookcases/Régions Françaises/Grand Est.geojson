@@ -6,6 +6,73 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.425536,
+          48.323784
+        ]
+      },
+      "properties": {
+        "title": "Place du Marché",
+        "lat": "48.323784",
+        "lon": "7.4255363",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ada20e09d112.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.14479,
+          48.041145
+        ]
+      },
+      "properties": {
+        "title": "Rue du Parc de la Fecht",
+        "lat": "48.0411446",
+        "lon": "7.14479",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ad8814eeba2f.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.464325,
+          48.274764
+        ]
+      },
+      "properties": {
+        "title": "Route de Strasbourg",
+        "lat": "48.2747636",
+        "lon": "7.464325",
+        "type": "BSB",
+        "observation": "dans l'intermarche"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.292797,
+          47.930015
+        ]
+      },
+      "properties": {
+        "title": "Rue du schloshoff",
+        "lat": "47.930015",
+        "lon": "7.292797",
+        "type": "BSB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.821058,
           49.885509
         ]

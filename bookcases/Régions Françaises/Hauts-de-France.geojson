@@ -6,6 +6,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.313657,
+          49.892653
+        ]
+      },
+      "properties": {
+        "title": "Rue Alcide Huber",
+        "lat": "49.8926532",
+        "lon": "2.3136573",
+        "type": "BSB",
+        "observation": "entre le parc et l'aire de jeux, à l'entrée de l'aire.",
+        "picture": "https://delivrez.fr/public/posts/img.6ad8970e0b095.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.549744,
+          50.623839
+        ]
+      },
+      "properties": {
+        "title": "Route nationale",
+        "lat": "50.6238393",
+        "lon": "2.5497439",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6aca0dc48fcb2.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.42872,
           50.628566
         ]

@@ -6,6 +6,145 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.432993,
+          51.908807
+        ]
+      },
+      "properties": {
+        "title": "Keilestraat",
+        "lat": "51.9088071",
+        "lon": "4.4329932",
+        "type": "BSB",
+        "observation": "Voedseltuin",
+        "picture": "https://delivrez.fr/public/posts/img.6ad36fb656a61.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.484631,
+          51.921215
+        ]
+      },
+      "properties": {
+        "title": "Grotekerkplein",
+        "lat": "51.921215",
+        "lon": "4.4846315",
+        "type": "BSB",
+        "observation": "Église St Laurent",
+        "picture": "https://delivrez.fr/public/posts/img.6ad1eaf1c0f0f.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.862524,
+          50.469424
+        ]
+      },
+      "properties": {
+        "title": "At the train station",
+        "lat": "50.4694241",
+        "lon": "4.8625243",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ace02f80a25c.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.258097,
+          50.524372
+        ]
+      },
+      "properties": {
+        "title": "Rue des Messes",
+        "lat": "50.5243723",
+        "lon": "5.2580972",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acb8d4066ed3.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.245845,
+          50.529555
+        ]
+      },
+      "properties": {
+        "title": "Cité Emile Vierset",
+        "lat": "50.529555",
+        "lon": "5.245845",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acb93bf7fea7.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.25359,
+          50.52591
+        ]
+      },
+      "properties": {
+        "title": "Rue de la Motte",
+        "lat": "50.52591",
+        "lon": "5.25359",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acb89fe7667f.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.333258,
+          50.934658
+        ]
+      },
+      "properties": {
+        "title": "Stokerijstraat",
+        "lat": "50.9346582",
+        "lon": "5.3332578",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6aca3e415ca41.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.220685,
+          50.747568
+        ]
+      },
+      "properties": {
+        "title": "Avenue Royale",
+        "lat": "50.7475682",
+        "lon": "3.2206847",
+        "type": "BSB",
+        "observation": "Crêche l'île aux trésors",
+        "picture": "https://delivrez.fr/public/posts/img.6ac26306bf921.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.258423,
           50.422995
         ]

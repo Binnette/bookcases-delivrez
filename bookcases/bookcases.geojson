@@ -6,6 +6,1125 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.845466,
+          46.329448
+        ]
+      },
+      "properties": {
+        "title": "place de l'église",
+        "lat": "46.3294482",
+        "lon": "2.8454664",
+        "type": "BSB",
+        "observation": "devant la supérette",
+        "picture": "https://delivrez.fr/public/posts/img.6ae36f9a3b068.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.192969,
+          45.972662
+        ]
+      },
+      "properties": {
+        "title": "Grande Rue - Persignat",
+        "lat": "45.9726621",
+        "lon": "3.1929694",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ae34ac80e052.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.160542,
+          45.966095
+        ]
+      },
+      "properties": {
+        "title": "boîte à livres",
+        "lat": "45.9660948",
+        "lon": "3.1605422",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ae384408ea8f.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.166996,
+          45.976732
+        ]
+      },
+      "properties": {
+        "title": "Place de l'Église",
+        "lat": "45.9767325",
+        "lon": "3.1669962",
+        "type": "BSB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.078959,
+          45.949887
+        ]
+      },
+      "properties": {
+        "title": "syndicat d'initiative",
+        "lat": "45.9498866",
+        "lon": "-1.0789586",
+        "type": "BSB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.389603,
+          48.873739
+        ]
+      },
+      "properties": {
+        "title": "Rue des Rigoles",
+        "lat": "48.8737385",
+        "lon": "2.3896032",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ae21e13ed9a9.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.695233,
+          43.167808
+        ]
+      },
+      "properties": {
+        "title": "Route de la Madrague",
+        "lat": "43.1678081",
+        "lon": "5.695233",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6adb3f5b31af4.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.708625,
+          43.935177
+        ]
+      },
+      "properties": {
+        "title": "Avenue des Anciens Combattants",
+        "lat": "43.9351772",
+        "lon": "3.7086247",
+        "type": "BSB",
+        "observation": "Dans le parc enfants",
+        "picture": "https://delivrez.fr/public/posts/img.6ade13a079bab.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.100723,
+          43.565958
+        ]
+      },
+      "properties": {
+        "title": "Allée du Ponant",
+        "lat": "43.565958",
+        "lon": "4.1007234",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6addb0aab3c9f.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.506667,
+          45.998479
+        ]
+      },
+      "properties": {
+        "title": "Place de la Mairie",
+        "lat": "45.9984786",
+        "lon": "3.5066668",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ade0c4a37af4.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.804835,
+          45.56117
+        ]
+      },
+      "properties": {
+        "title": "Rue du Prin",
+        "lat": "45.56117",
+        "lon": "4.8048347",
+        "type": "BSB",
+        "observation": "devant l'école",
+        "picture": "https://delivrez.fr/public/posts/img.6ae04d2c64268.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.874009,
+          44.159955
+        ]
+      },
+      "properties": {
+        "title": "Lotissement des Cantarelles",
+        "lat": "44.1599549",
+        "lon": "4.8740085",
+        "type": "BSB",
+        "observation": "Boite recto-verso",
+        "picture": "https://delivrez.fr/public/posts/img.6adca8f277cea.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.492638,
+          45.962644
+        ]
+      },
+      "properties": {
+        "title": "Rue Gambetta",
+        "lat": "45.9626443",
+        "lon": "3.4926377",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ade1a8bc9274.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.473566,
+          45.964319
+        ]
+      },
+      "properties": {
+        "title": "Rue Gambetta",
+        "lat": "45.9643194",
+        "lon": "3.473566",
+        "type": "BSB",
+        "observation": "entrée du parc",
+        "picture": "https://delivrez.fr/public/posts/img.6ade17f70cc66.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.663196,
+          44.000365
+        ]
+      },
+      "properties": {
+        "title": "Route du Vigan",
+        "lat": "44.0003651",
+        "lon": "3.6631963",
+        "type": "BSB",
+        "observation": "Le Rey, près du 1273",
+        "picture": "https://delivrez.fr/public/posts/img.6adcef1a9cb13.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.027646,
+          47.320581
+        ]
+      },
+      "properties": {
+        "title": "parc de l'arquebuse",
+        "lat": "47.3205811",
+        "lon": "5.0276464",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6adcd58ccb89a.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.874572,
+          44.163457
+        ]
+      },
+      "properties": {
+        "title": "Avenue du Mont Ventoux",
+        "lat": "44.1634565",
+        "lon": "4.8745722",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6adca6c2e3de1.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.425536,
+          48.323784
+        ]
+      },
+      "properties": {
+        "title": "Place du Marché",
+        "lat": "48.323784",
+        "lon": "7.4255363",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ada20e09d112.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.446791,
+          45.973765
+        ]
+      },
+      "properties": {
+        "title": "Rue Emile Zola",
+        "lat": "45.9737645",
+        "lon": "3.4467915",
+        "type": "BSB",
+        "observation": "en face de la mairie"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.663239,
+          44.000033
+        ]
+      },
+      "properties": {
+        "title": "Route du Vigan",
+        "lat": "44.0000327",
+        "lon": "3.6632391",
+        "type": "BSB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.313657,
+          49.892653
+        ]
+      },
+      "properties": {
+        "title": "Rue Alcide Huber",
+        "lat": "49.8926532",
+        "lon": "2.3136573",
+        "type": "BSB",
+        "observation": "entre le parc et l'aire de jeux, à l'entrée de l'aire.",
+        "picture": "https://delivrez.fr/public/posts/img.6ad8970e0b095.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.14479,
+          48.041145
+        ]
+      },
+      "properties": {
+        "title": "Rue du Parc de la Fecht",
+        "lat": "48.0411446",
+        "lon": "7.14479",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ad8814eeba2f.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.910166,
+          48.85664
+        ]
+      },
+      "properties": {
+        "title": "au bord de l'eau",
+        "lat": "48.8566401",
+        "lon": "2.9101662",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ad63b3d1c6da.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.464325,
+          48.274764
+        ]
+      },
+      "properties": {
+        "title": "Route de Strasbourg",
+        "lat": "48.2747636",
+        "lon": "7.464325",
+        "type": "BSB",
+        "observation": "dans l'intermarche"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.607156,
+          43.422502
+        ]
+      },
+      "properties": {
+        "title": "Quai Baptiste Guitard",
+        "lat": "43.4225019",
+        "lon": "3.6071556",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ad1f2d144658.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.432993,
+          51.908807
+        ]
+      },
+      "properties": {
+        "title": "Keilestraat",
+        "lat": "51.9088071",
+        "lon": "4.4329932",
+        "type": "BSB",
+        "observation": "Voedseltuin",
+        "picture": "https://delivrez.fr/public/posts/img.6ad36fb656a61.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.834128,
+          42.871111
+        ]
+      },
+      "properties": {
+        "title": "Rue du Village",
+        "lat": "42.8711115",
+        "lon": "1.8341282",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ad48fdaedd1f.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.741498,
+          47.154584
+        ]
+      },
+      "properties": {
+        "title": "Dampierre  -  Place Arthur Gaulard",
+        "lat": "47.1545838",
+        "lon": "5.7414979",
+        "type": "BSB",
+        "observation": "sur la rue",
+        "picture": "https://delivrez.fr/public/posts/img.6ad212caec4db.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.484631,
+          51.921215
+        ]
+      },
+      "properties": {
+        "title": "Grotekerkplein",
+        "lat": "51.921215",
+        "lon": "4.4846315",
+        "type": "BSB",
+        "observation": "Église St Laurent",
+        "picture": "https://delivrez.fr/public/posts/img.6ad1eaf1c0f0f.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.500055,
+          45.115255
+        ]
+      },
+      "properties": {
+        "title": "Avenue de la République",
+        "lat": "45.1152548",
+        "lon": "0.5000547",
+        "type": "BSB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.68804,
+          45.157556
+        ]
+      },
+      "properties": {
+        "title": "Allée des Vergers",
+        "lat": "45.157556",
+        "lon": "0.6880398",
+        "type": "BSB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.686544,
+          45.245038
+        ]
+      },
+      "properties": {
+        "title": "Place du Jardin Public",
+        "lat": "45.2450381",
+        "lon": "0.6865439",
+        "type": "BSB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.292797,
+          47.930015
+        ]
+      },
+      "properties": {
+        "title": "Rue du schloshoff",
+        "lat": "47.930015",
+        "lon": "7.292797",
+        "type": "BSB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.7041,
+          44.82748
+        ]
+      },
+      "properties": {
+        "title": "Couze et St Front - Route de Lanquais",
+        "lat": "44.8274804",
+        "lon": "0.7041002",
+        "type": "BSB",
+        "observation": "abribus près de la poste",
+        "picture": "https://delivrez.fr/public/posts/img.6ace07fc5c7cd.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.495305,
+          48.396572
+        ]
+      },
+      "properties": {
+        "title": "D14",
+        "lat": "48.396572",
+        "lon": "-2.495305",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ace5a26be4e6.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.862524,
+          50.469424
+        ]
+      },
+      "properties": {
+        "title": "At the train station",
+        "lat": "50.4694241",
+        "lon": "4.8625243",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ace02f80a25c.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.035795,
+          48.779756
+        ]
+      },
+      "properties": {
+        "title": "Place André Malraux",
+        "lat": "48.779756",
+        "lon": "2.0357954",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acf54a704cbd.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.275272,
+          44.964067
+        ]
+      },
+      "properties": {
+        "title": "Route du Poujol",
+        "lat": "44.9640667",
+        "lon": "1.2752717",
+        "type": "BSB",
+        "observation": "arrêt de bus en face de l'école primaire",
+        "picture": "https://delivrez.fr/public/posts/img.6ace2dabcdceb.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.008418,
+          45.536622
+        ]
+      },
+      "properties": {
+        "title": "boite",
+        "lat": "45.5366223",
+        "lon": "3.0084179",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acf35be7a9eb.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.564092,
+          44.854689
+        ]
+      },
+      "properties": {
+        "title": "Creysse - impasse Bella Riva",
+        "lat": "44.8546893",
+        "lon": "0.5640917",
+        "type": "BSB",
+        "observation": "Bel. âge Creyssois",
+        "picture": "https://delivrez.fr/public/posts/img.6acd1aaf1d32e.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.588177,
+          45.178237
+        ]
+      },
+      "properties": {
+        "title": "Rue Jeanne Récamier",
+        "lat": "45.1782366",
+        "lon": "1.5881766",
+        "type": "BSB",
+        "observation": "à côté de l'abribus",
+        "picture": "https://delivrez.fr/public/posts/img.6ace573765b12.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.518315,
+          49.002944
+        ]
+      },
+      "properties": {
+        "title": "Avenue Charles de Gaulle",
+        "lat": "49.0029441",
+        "lon": "2.5183154",
+        "type": "BSB",
+        "observation": "Parking Mairie",
+        "picture": "https://delivrez.fr/public/posts/img.6ac37be8343a7.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.549744,
+          50.623839
+        ]
+      },
+      "properties": {
+        "title": "Route nationale",
+        "lat": "50.6238393",
+        "lon": "2.5497439",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6aca0dc48fcb2.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.438723,
+          47.487833
+        ]
+      },
+      "properties": {
+        "title": "Aubigny sur Nere - Rue Pierre Karmann",
+        "lat": "47.4878332",
+        "lon": "2.4387228",
+        "type": "BSB",
+        "observation": "près de l'église",
+        "picture": "https://delivrez.fr/public/posts/img.6ac61c8c2c18d.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.284513,
+          47.100395
+        ]
+      },
+      "properties": {
+        "title": "place de l'église",
+        "lat": "47.100395",
+        "lon": "2.2845128",
+        "type": "BSB",
+        "observation": "boite à livres",
+        "picture": "https://delivrez.fr/public/posts/img.6ac62ff6dd340.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.258097,
+          50.524372
+        ]
+      },
+      "properties": {
+        "title": "Rue des Messes",
+        "lat": "50.5243723",
+        "lon": "5.2580972",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acb8d4066ed3.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.293809,
+          47.517917
+        ]
+      },
+      "properties": {
+        "title": "Rue du Calvaire",
+        "lat": "47.517917",
+        "lon": "-1.2938091",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acba09aaf2d6.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.251732,
+          47.024156
+        ]
+      },
+      "properties": {
+        "title": "Rue Monseigneur Sobeaux",
+        "lat": "47.0241557",
+        "lon": "-2.2517323",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acb68f451870.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.245845,
+          50.529555
+        ]
+      },
+      "properties": {
+        "title": "Cité Emile Vierset",
+        "lat": "50.529555",
+        "lon": "5.245845",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acb93bf7fea7.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.25359,
+          50.52591
+        ]
+      },
+      "properties": {
+        "title": "Rue de la Motte",
+        "lat": "50.52591",
+        "lon": "5.25359",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acb89fe7667f.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.250483,
+          47.026295
+        ]
+      },
+      "properties": {
+        "title": "plage petit vieil",
+        "lat": "47.0262951",
+        "lon": "-2.2504828",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acb579a64e4e.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.247781,
+          47.021323
+        ]
+      },
+      "properties": {
+        "title": "Rue des Dunes",
+        "lat": "47.021323",
+        "lon": "-2.2477808",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acb531f89bfd.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.246022,
+          46.999792
+        ]
+      },
+      "properties": {
+        "title": "Rue du Rosaire",
+        "lat": "46.9997922",
+        "lon": "-2.2460219",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6aca1dd7875c3.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.605706,
+          42.964978
+        ]
+      },
+      "properties": {
+        "title": "laverie foix",
+        "lat": "42.9649779",
+        "lon": "1.6057058",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acb38fcacd11.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.333258,
+          50.934658
+        ]
+      },
+      "properties": {
+        "title": "Stokerijstraat",
+        "lat": "50.9346582",
+        "lon": "5.3332578",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6aca3e415ca41.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.266492,
+          46.979004
+        ]
+      },
+      "properties": {
+        "title": "Rue de L Hôtel de ville",
+        "lat": "46.9790039",
+        "lon": "-2.2664916",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6aca08db4b1cf.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.272847,
+          45.243647
+        ]
+      },
+      "properties": {
+        "title": "Impasse de tout Vent",
+        "lat": "45.2436474",
+        "lon": "-0.2728471",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ac8c269df86c.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.809883,
+          45.488323
+        ]
+      },
+      "properties": {
+        "title": "Boulevard des Allées",
+        "lat": "45.4883227",
+        "lon": "4.8098832",
+        "type": "BSB",
+        "observation": "dans le jardin d'enfants",
+        "picture": "https://delivrez.fr/public/posts/img.6ac67a0c0af67.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.389069,
+          45.740154
+        ]
+      },
+      "properties": {
+        "title": "Place de la Gare",
+        "lat": "45.7401536",
+        "lon": "0.3890692",
+        "type": "BSB",
+        "observation": "Dans une cabine téléphonique, sur le parking de la gare",
+        "picture": "https://delivrez.fr/public/posts/img.6ac75541c0972.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.220685,
+          50.747568
+        ]
+      },
+      "properties": {
+        "title": "Avenue Royale",
+        "lat": "50.7475682",
+        "lon": "3.2206847",
+        "type": "BSB",
+        "observation": "Crêche l'île aux trésors",
+        "picture": "https://delivrez.fr/public/posts/img.6ac26306bf921.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.43277,
+          46.464404
+        ]
+      },
+      "properties": {
+        "title": "Grand' Rue",
+        "lat": "46.4644043",
+        "lon": "3.4327697",
+        "type": "BSB",
+        "observation": "sous porche près de l'église",
+        "picture": "https://delivrez.fr/public/posts/img.6ac26473b5ed3.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.594054,
+          46.379126
+        ]
+      },
+      "properties": {
+        "title": "Rue du Château",
+        "lat": "46.3791265",
+        "lon": "3.594054",
+        "type": "BSB",
+        "observation": "centre social"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.520463,
+          46.405298
+        ]
+      },
+      "properties": {
+        "title": "Route de Jaligny-sur-Besbre",
+        "lat": "46.4052981",
+        "lon": "3.5204633",
+        "type": "BSB",
+        "observation": "en face mairie"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.627395,
+          47.471153
+        ]
+      },
+      "properties": {
+        "title": "Place Hubert Fillay",
+        "lat": "47.4711525",
+        "lon": "1.6273954",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ac1243be4fa1.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.758686,
+          45.707533
+        ]
+      },
+      "properties": {
+        "title": "Rue d'Angoulême",
+        "lat": "45.7075333",
+        "lon": "0.758686",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6abf8d4e1f855.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.42872,
           50.628566
         ]
@@ -8901,23 +10020,6 @@
         "lon": "2.4395828",
         "type": "BSB",
         "picture": "https://delivrez.fr/public/posts/img.69f5ef8a350d3.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.431554,
-          48.697205
-        ]
-      },
-      "properties": {
-        "title": "Place Anatole France",
-        "lat": "48.6972052",
-        "lon": "2.4315544",
-        "type": "BSB",
-        "picture": "https://delivrez.fr/public/posts/img.69f5edcd03cf3.png"
       }
     },
     {
@@ -30295,23 +31397,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.607156,
-          43.422502
-        ]
-      },
-      "properties": {
-        "title": "Quai Baptiste Guitard",
-        "lat": "43.4225019",
-        "lon": "3.6071556",
-        "type": "BSB",
-        "picture": "https://delivrez.fr/public/posts/img.67f7dc90e65b9.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.224616,
           47.126463
         ]
@@ -45457,24 +46542,6 @@
         "lon": "4.9898797",
         "type": "BSB",
         "picture": "https://delivrez.fr/public/posts/img.66b65d6622e5b.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.703769,
-          44.829789
-        ]
-      },
-      "properties": {
-        "title": "Avenue de Cahors",
-        "lat": "44.8297894",
-        "lon": "0.7037689",
-        "type": "BSB",
-        "observation": "Face à la Poste",
-        "picture": "https://delivrez.fr/public/posts/img.66b63c866ac2c.png"
       }
     },
     {
@@ -62465,24 +63532,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.319155,
-          44.637772
-        ]
-      },
-      "properties": {
-        "title": "Place de la Libération",
-        "lat": "44.6377722",
-        "lon": "-0.3191552",
-        "type": "BSB",
-        "observation": "devant le cinéma",
-        "picture": "https://delivrez.fr/public/posts/img.65057abae58ec.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.75932,
           45.159327
         ]
@@ -66868,23 +67917,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.100723,
-          43.565958
-        ]
-      },
-      "properties": {
-        "title": "Allée du Ponant",
-        "lat": "43.565958",
-        "lon": "4.1007234",
-        "type": "BSB",
-        "picture": "https://delivrez.fr/public/posts/img.64d5de0883892.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.61036,
           46.519951
         ]
@@ -70126,23 +71158,6 @@
         "lon": "-0.1207638",
         "type": "BSB",
         "picture": "https://delivrez.fr/public/posts/img.64a1896a519f3.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.389069,
-          45.740154
-        ]
-      },
-      "properties": {
-        "title": "Place de la Gare",
-        "lat": "45.7401536",
-        "lon": "0.3890692",
-        "type": "BSB",
-        "observation": "Dans une cabine téléphonique, sur le parking de la gare"
       }
     },
     {
@@ -87752,23 +88767,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.284513,
-          47.100395
-        ]
-      },
-      "properties": {
-        "title": "place de l'église",
-        "lat": "47.100395",
-        "lon": "2.2845128",
-        "type": "BSB",
-        "observation": "boite à livres"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           6.14952,
           48.724549
         ]
@@ -90592,23 +91590,6 @@
         "type": "BSB",
         "observation": "place de l'église",
         "picture": "https://delivrez.fr/public/posts/img.616abc4adfb45.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.588177,
-          45.178237
-        ]
-      },
-      "properties": {
-        "title": "Rue Jeanne Récamier",
-        "lat": "45.1782366",
-        "lon": "1.5881766",
-        "type": "BSB",
-        "observation": "à côté de l'abribus"
       }
     },
     {

@@ -6,6 +6,126 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.708625,
+          43.935177
+        ]
+      },
+      "properties": {
+        "title": "Avenue des Anciens Combattants",
+        "lat": "43.9351772",
+        "lon": "3.7086247",
+        "type": "BSB",
+        "observation": "Dans le parc enfants",
+        "picture": "https://delivrez.fr/public/posts/img.6ade13a079bab.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.100723,
+          43.565958
+        ]
+      },
+      "properties": {
+        "title": "Allée du Ponant",
+        "lat": "43.565958",
+        "lon": "4.1007234",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6addb0aab3c9f.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.663196,
+          44.000365
+        ]
+      },
+      "properties": {
+        "title": "Route du Vigan",
+        "lat": "44.0003651",
+        "lon": "3.6631963",
+        "type": "BSB",
+        "observation": "Le Rey, près du 1273",
+        "picture": "https://delivrez.fr/public/posts/img.6adcef1a9cb13.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.663239,
+          44.000033
+        ]
+      },
+      "properties": {
+        "title": "Route du Vigan",
+        "lat": "44.0000327",
+        "lon": "3.6632391",
+        "type": "BSB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.607156,
+          43.422502
+        ]
+      },
+      "properties": {
+        "title": "Quai Baptiste Guitard",
+        "lat": "43.4225019",
+        "lon": "3.6071556",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ad1f2d144658.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.834128,
+          42.871111
+        ]
+      },
+      "properties": {
+        "title": "Rue du Village",
+        "lat": "42.8711115",
+        "lon": "1.8341282",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ad48fdaedd1f.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.605706,
+          42.964978
+        ]
+      },
+      "properties": {
+        "title": "laverie foix",
+        "lat": "42.9649779",
+        "lon": "1.6057058",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acb38fcacd11.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.56225,
           42.947101
         ]
@@ -1877,23 +1997,6 @@
         "lon": "3.1088647",
         "type": "BSB",
         "picture": "https://delivrez.fr/public/posts/img.680fa064bdf21.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.607156,
-          43.422502
-        ]
-      },
-      "properties": {
-        "title": "Quai Baptiste Guitard",
-        "lat": "43.4225019",
-        "lon": "3.6071556",
-        "type": "BSB",
-        "picture": "https://delivrez.fr/public/posts/img.67f7dc90e65b9.png"
       }
     },
     {
@@ -4041,23 +4144,6 @@
         "lon": "4.09303",
         "type": "BSB",
         "picture": "https://delivrez.fr/public/posts/img.64d69038e1700.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.100723,
-          43.565958
-        ]
-      },
-      "properties": {
-        "title": "Allée du Ponant",
-        "lat": "43.565958",
-        "lon": "4.1007234",
-        "type": "BSB",
-        "picture": "https://delivrez.fr/public/posts/img.64d5de0883892.png"
       }
     },
     {

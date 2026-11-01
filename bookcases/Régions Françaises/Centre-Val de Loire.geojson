@@ -6,6 +6,59 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.438723,
+          47.487833
+        ]
+      },
+      "properties": {
+        "title": "Aubigny sur Nere - Rue Pierre Karmann",
+        "lat": "47.4878332",
+        "lon": "2.4387228",
+        "type": "BSB",
+        "observation": "près de l'église",
+        "picture": "https://delivrez.fr/public/posts/img.6ac61c8c2c18d.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.284513,
+          47.100395
+        ]
+      },
+      "properties": {
+        "title": "place de l'église",
+        "lat": "47.100395",
+        "lon": "2.2845128",
+        "type": "BSB",
+        "observation": "boite à livres",
+        "picture": "https://delivrez.fr/public/posts/img.6ac62ff6dd340.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.627395,
+          47.471153
+        ]
+      },
+      "properties": {
+        "title": "Place Hubert Fillay",
+        "lat": "47.4711525",
+        "lon": "1.6273954",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ac1243be4fa1.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.422401,
           47.115149
         ]
@@ -5061,23 +5114,6 @@
         "type": "BSB",
         "observation": "_",
         "picture": "https://delivrez.fr/public/posts/img.624ad2795d75c.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.284513,
-          47.100395
-        ]
-      },
-      "properties": {
-        "title": "place de l'église",
-        "lat": "47.100395",
-        "lon": "2.2845128",
-        "type": "BSB",
-        "observation": "boite à livres"
       }
     },
     {

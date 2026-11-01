@@ -6,6 +6,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.027646,
+          47.320581
+        ]
+      },
+      "properties": {
+        "title": "parc de l'arquebuse",
+        "lat": "47.3205811",
+        "lon": "5.0276464",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6adcd58ccb89a.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.741498,
+          47.154584
+        ]
+      },
+      "properties": {
+        "title": "Dampierre  -  Place Arthur Gaulard",
+        "lat": "47.1545838",
+        "lon": "5.7414979",
+        "type": "BSB",
+        "observation": "sur la rue",
+        "picture": "https://delivrez.fr/public/posts/img.6ad212caec4db.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.127686,
           47.630037
         ]

@@ -6,6 +6,108 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.293809,
+          47.517917
+        ]
+      },
+      "properties": {
+        "title": "Rue du Calvaire",
+        "lat": "47.517917",
+        "lon": "-1.2938091",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acba09aaf2d6.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.251732,
+          47.024156
+        ]
+      },
+      "properties": {
+        "title": "Rue Monseigneur Sobeaux",
+        "lat": "47.0241557",
+        "lon": "-2.2517323",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acb68f451870.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.250483,
+          47.026295
+        ]
+      },
+      "properties": {
+        "title": "plage petit vieil",
+        "lat": "47.0262951",
+        "lon": "-2.2504828",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acb579a64e4e.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.247781,
+          47.021323
+        ]
+      },
+      "properties": {
+        "title": "Rue des Dunes",
+        "lat": "47.021323",
+        "lon": "-2.2477808",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acb531f89bfd.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.246022,
+          46.999792
+        ]
+      },
+      "properties": {
+        "title": "Rue du Rosaire",
+        "lat": "46.9997922",
+        "lon": "-2.2460219",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6aca1dd7875c3.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.266492,
+          46.979004
+        ]
+      },
+      "properties": {
+        "title": "Rue de L Hôtel de ville",
+        "lat": "46.9790039",
+        "lon": "-2.2664916",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6aca08db4b1cf.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.31235,
           46.973525
         ]
