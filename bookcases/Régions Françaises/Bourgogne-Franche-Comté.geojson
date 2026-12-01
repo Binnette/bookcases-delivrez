@@ -6,6 +6,93 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.630737,
+          47.271227
+        ]
+      },
+      "properties": {
+        "title": "Impasse de l'École",
+        "lat": "47.2712267",
+        "lon": "5.6307368",
+        "type": "BSB",
+        "observation": "près de l'église",
+        "picture": "https://delivrez.fr/public/posts/img.6b0054948ba0b.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.738922,
+          46.875013
+        ]
+      },
+      "properties": {
+        "title": "Place Sainte-Marie",
+        "lat": "46.8750132",
+        "lon": "4.7389219",
+        "type": "BSB",
+        "observation": "Boîte à livre située devant le commerce Vival",
+        "picture": "https://delivrez.fr/public/posts/img.6aa2e929442d0.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.090585,
+          47.801822
+        ]
+      },
+      "properties": {
+        "title": "Route nationale",
+        "lat": "47.8018215",
+        "lon": "4.0905845",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6a92e218eb450.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.215167,
+          47.241558
+        ]
+      },
+      "properties": {
+        "title": "Rue de Dijon",
+        "lat": "47.2415583",
+        "lon": "5.2151667",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6af1cf9356f50.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.074439,
+          47.335228
+        ]
+      },
+      "properties": {
+        "title": "Rue en Paillery",
+        "lat": "47.3352278",
+        "lon": "5.0744392",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6af18c14888dc.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.027646,
           47.320581
         ]
@@ -8235,23 +8322,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.738921,
-          46.87511
-        ]
-      },
-      "properties": {
-        "title": "32 place sainte marie",
-        "lat": "46.8751099",
-        "lon": "4.7389211",
-        "type": "BSB",
-        "observation": "Boîte à livre située devant le commerce Vival"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           4.84881,
           46.783353
         ]
@@ -10664,22 +10734,6 @@
         "lon": "4.4074977",
         "type": "BSB",
         "observation": "Se situe au niveau du Bourg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.090879,
-          47.801787
-        ]
-      },
-      "properties": {
-        "title": "43 route nationale",
-        "lat": "47.8017873",
-        "lon": "4.0908788",
-        "type": "BSB"
       }
     },
     {

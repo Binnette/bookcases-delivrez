@@ -6,6 +6,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.705775,
+          49.995023
+        ]
+      },
+      "properties": {
+        "title": "Place François Mitterrand",
+        "lat": "49.9950233",
+        "lon": "4.705775",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6b0182f598800.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.702793,
+          49.99245
+        ]
+      },
+      "properties": {
+        "title": "Place Aristide Briand",
+        "lat": "49.99245",
+        "lon": "4.7027933",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6b0180c40feb3.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.425536,
           48.323784
         ]

@@ -6,6 +6,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -3.050358,
+          48.07989
+        ]
+      },
+      "properties": {
+        "title": "Rue de Pontivy",
+        "lat": "48.0798898",
+        "lon": "-3.050358",
+        "type": "BSB",
+        "observation": "à côté de l'école",
+        "picture": "https://delivrez.fr/public/posts/img.6b005af317aaa.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.034117,
+          48.776997
+        ]
+      },
+      "properties": {
+        "title": "Rue Gilles le Guen",
+        "lat": "48.7769967",
+        "lon": "-3.0341171",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6af0a6b3010ce.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.223406,
+          48.246723
+        ]
+      },
+      "properties": {
+        "title": "Rue de Châtillon",
+        "lat": "48.2467234",
+        "lon": "-1.223406",
+        "type": "BSB",
+        "observation": "rue de chatillon",
+        "picture": "https://delivrez.fr/public/posts/img.6a998fb1b10ed.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.395964,
+          48.259965
+        ]
+      },
+      "properties": {
+        "title": "Rue de l'Étang",
+        "lat": "48.2599648",
+        "lon": "-1.3959638",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6aa6964425534.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.883378,
+          48.566029
+        ]
+      },
+      "properties": {
+        "title": "Rue d'Argoat",
+        "lat": "48.5660292",
+        "lon": "-2.8833779",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6af0769c35631.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.778613,
+          47.799686
+        ]
+      },
+      "properties": {
+        "title": "Rospico",
+        "lat": "47.7996862",
+        "lon": "-3.7786134",
+        "type": "BSB",
+        "observation": "Joli point de vue"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.495305,
           48.396572
         ]
@@ -453,24 +557,6 @@
         "type": "BSB",
         "observation": "à côté de l'église dans le jardin du haut le long de la rue du Bourg",
         "picture": "https://delivrez.fr/public/posts/img.6a58f801553ec.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.223397,
-          48.246741
-        ]
-      },
-      "properties": {
-        "title": "boîte à livre",
-        "lat": "48.2467406",
-        "lon": "-1.2233966",
-        "type": "BSB",
-        "observation": "rue de chatillon",
-        "picture": "https://delivrez.fr/public/posts/img.6a19d7c129b6a.png"
       }
     },
     {
@@ -8108,22 +8194,6 @@
         "lon": "-1.7868492",
         "type": "BSB",
         "observation": "AIRE DE JEUX"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.396114,
-          48.259954
-        ]
-      },
-      "properties": {
-        "title": "RUE DU CAMPING",
-        "lat": "48.2599545",
-        "lon": "-1.3961142",
-        "type": "BSB"
       }
     },
     {

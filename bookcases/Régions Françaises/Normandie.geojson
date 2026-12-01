@@ -6,6 +6,41 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -1.808447,
+          49.512868
+        ]
+      },
+      "properties": {
+        "title": "Route du Rozel",
+        "lat": "49.5128682",
+        "lon": "-1.8084469",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6af1d4552fa58.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.224589,
+          49.507635
+        ]
+      },
+      "properties": {
+        "title": "Dans la galerie du centre Océans",
+        "lat": "49.5076348",
+        "lon": "0.2245887",
+        "type": "BSB",
+        "observation": "Nouvel emplacement . Devant le trompe oeil bibliothèque",
+        "picture": "https://delivrez.fr/public/posts/img.6ae84a3dc54c7.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.229889,
           49.607656
         ]

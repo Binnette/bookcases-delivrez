@@ -6,6 +6,57 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.457267,
+          50.371417
+        ]
+      },
+      "properties": {
+        "title": "Clos des Meuniers",
+        "lat": "50.3714166",
+        "lon": "3.4572666",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6af97cee305e6.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.48904,
+          51.064735
+        ]
+      },
+      "properties": {
+        "title": "rue des dunes",
+        "lat": "51.0647347",
+        "lon": "2.4890403",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6af2fac978a86.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.376419,
+          50.472949
+        ]
+      },
+      "properties": {
+        "title": "Rue du Grand Chemin",
+        "lat": "50.4729489",
+        "lon": "3.3764189",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6af4962d59fa5.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.313657,
           49.892653
         ]
@@ -67,23 +118,6 @@
         "lat": "50.9521737",
         "lon": "2.3693728",
         "type": "BSB"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.48904,
-          51.064735
-        ]
-      },
-      "properties": {
-        "title": "rue des dunes",
-        "lat": "51.0647347",
-        "lon": "2.4890403",
-        "type": "BSB",
-        "picture": "https://delivrez.fr/public/posts/img.6a9ea0564b5a3.png"
       }
     },
     {

@@ -6,6 +6,128 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -0.925273,
+          45.674181
+        ]
+      },
+      "properties": {
+        "title": "Rue Carnot",
+        "lat": "45.674181",
+        "lon": "-0.925273",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ad0bc63d505b.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.977337,
+          45.709071
+        ]
+      },
+      "properties": {
+        "title": "Rive Gauche du Port",
+        "lat": "45.7090706",
+        "lon": "-0.9773369",
+        "type": "BSB",
+        "observation": "l'eguille",
+        "picture": "https://delivrez.fr/public/posts/img.6a943f86388a0.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.286096,
+          45.941979
+        ]
+      },
+      "properties": {
+        "title": "Rue de la Mazelle",
+        "lat": "45.9419793",
+        "lon": "1.2860965",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6af724a7c11bf.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.255062,
+          45.844741
+        ]
+      },
+      "properties": {
+        "title": "Avenue Emile Labussière",
+        "lat": "45.8447409",
+        "lon": "1.2550618",
+        "type": "BSB",
+        "observation": "dans le parc Victor Thuillat",
+        "picture": "https://delivrez.fr/public/posts/img.6afc15873b7f4.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.181063,
+          45.245658
+        ]
+      },
+      "properties": {
+        "title": "Route de la Mairie",
+        "lat": "45.2456579",
+        "lon": "-0.1810633",
+        "type": "BSB",
+        "observation": "Parking salle des fêtes côté Mairie de Neuvicq",
+        "picture": "https://delivrez.fr/public/posts/img.6aeb333dbfc51.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.326036,
+          45.810568
+        ]
+      },
+      "properties": {
+        "title": "Place Léon Betoulle",
+        "lat": "45.8105681",
+        "lon": "1.3260364",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6aec5009533ca.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.089177,
+          46.286324
+        ]
+      },
+      "properties": {
+        "title": "Rue de la Plaine",
+        "lat": "46.2863235",
+        "lon": "-0.0891771",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ae709bb44987.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.078959,
           45.949887
         ]
@@ -393,23 +515,6 @@
         "lon": "-0.5133649",
         "type": "BSB",
         "observation": "aire de jeux"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.97731,
-          45.709066
-        ]
-      },
-      "properties": {
-        "title": "Rive Gauche du Port",
-        "lat": "45.7090655",
-        "lon": "-0.9773096",
-        "type": "BSB",
-        "observation": "l'eguille"
       }
     },
     {
@@ -23930,22 +24035,6 @@
         "lon": "-0.14932",
         "type": "BSB",
         "observation": "Grande armoire métallique vitrée avec banc à l'ombre"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.925236,
-          45.674226
-        ]
-      },
-      "properties": {
-        "title": "Angle rue Carnot et rue du Lavoir - Bord de Seudre",
-        "lat": "45.6742259",
-        "lon": "-0.9252358",
-        "type": "BSB"
       }
     },
     {

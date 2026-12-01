@@ -6,6 +6,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.241489,
+          43.611691
+        ]
+      },
+      "properties": {
+        "title": "Leclerc Siala",
+        "lat": "43.6116907",
+        "lon": "2.2414886",
+        "type": "BSB",
+        "observation": "Galerie marchande"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           3.708625,
           43.935177
         ]
@@ -16,7 +33,41 @@
         "lon": "3.7086247",
         "type": "BSB",
         "observation": "Dans le parc enfants",
-        "picture": "https://delivrez.fr/public/posts/img.6ade13a079bab.png"
+        "picture": "https://delivrez.fr/public/posts/img.6af988360fe46.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.834148,
+          42.871089
+        ]
+      },
+      "properties": {
+        "title": "Rue du Village",
+        "lat": "42.8710887",
+        "lon": "1.8341475",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ad5c6b858785.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.597773,
+          42.955321
+        ]
+      },
+      "properties": {
+        "title": "Avenue de Cadirac",
+        "lat": "42.9553208",
+        "lon": "1.5977733",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6aba777a6d129.png"
       }
     },
     {
@@ -92,23 +143,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.834128,
-          42.871111
-        ]
-      },
-      "properties": {
-        "title": "Rue du Village",
-        "lat": "42.8711115",
-        "lon": "1.8341282",
-        "type": "BSB",
-        "picture": "https://delivrez.fr/public/posts/img.6ad48fdaedd1f.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           1.605706,
           42.964978
         ]
@@ -136,22 +170,6 @@
         "lon": "1.56225",
         "type": "BSB",
         "picture": "https://delivrez.fr/public/posts/img.6aba875fbd522.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.597773,
-          42.955321
-        ]
-      },
-      "properties": {
-        "title": "Avenue de Cadirac",
-        "lat": "42.9553208",
-        "lon": "1.5977733",
-        "type": "BSB"
       }
     },
     {

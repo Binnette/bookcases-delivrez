@@ -6,6 +6,181 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          3.229982,
+          46.291187
+        ]
+      },
+      "properties": {
+        "title": "Route de Chareil",
+        "lat": "46.2911872",
+        "lon": "3.2299819",
+        "type": "BSB",
+        "observation": "Préau vers garderie",
+        "picture": "https://delivrez.fr/public/posts/img.6b02f851487c9.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.207054,
+          46.303866
+        ]
+      },
+      "properties": {
+        "title": "Rue Valéry Larbaud",
+        "lat": "46.3038656",
+        "lon": "3.2070544",
+        "type": "BSB",
+        "observation": "mairie",
+        "picture": "https://delivrez.fr/public/posts/img.6b02fb1a54e65.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.222709,
+          46.270415
+        ]
+      },
+      "properties": {
+        "title": "rue de la Mairie",
+        "lat": "46.2704155",
+        "lon": "3.2227089",
+        "type": "BSB",
+        "observation": "En face mairie",
+        "picture": "https://delivrez.fr/public/posts/img.6b02f4d1af2a4.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.646022,
+          45.479542
+        ]
+      },
+      "properties": {
+        "title": "Passage des Voutes",
+        "lat": "45.4795417",
+        "lon": "4.6460217",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6b0156f1427f0.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.008418,
+          45.536622
+        ]
+      },
+      "properties": {
+        "title": "boite",
+        "lat": "45.5366223",
+        "lon": "3.0084179",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6acf63b87d23d.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.43277,
+          46.464404
+        ]
+      },
+      "properties": {
+        "title": "Grand' Rue",
+        "lat": "46.4644043",
+        "lon": "3.4327697",
+        "type": "BSB",
+        "observation": "sous porche près de l'église",
+        "picture": "https://delivrez.fr/public/posts/img.6ac260d9ecf15.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.166996,
+          45.976732
+        ]
+      },
+      "properties": {
+        "title": "Place de l'Église",
+        "lat": "45.9767325",
+        "lon": "3.1669962",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ae3531a475fa.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.76121,
+          46.019209
+        ]
+      },
+      "properties": {
+        "title": "Route de Flecheres",
+        "lat": "46.0192089",
+        "lon": "4.7612097",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6afc58f23a8ae.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.828655,
+          45.730189
+        ]
+      },
+      "properties": {
+        "title": "Rue Jacques Monod",
+        "lat": "45.730189",
+        "lon": "4.8286555",
+        "type": "BSB",
+        "observation": "jardin",
+        "picture": "https://delivrez.fr/public/posts/img.6af326e57c569.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.109499,
+          45.961154
+        ]
+      },
+      "properties": {
+        "title": "Rue des Caves",
+        "lat": "45.9611542",
+        "lon": "3.1094988",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ae606fdb5cb7.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.845466,
           46.329448
         ]
@@ -51,22 +226,6 @@
         "lon": "3.1605422",
         "type": "BSB",
         "picture": "https://delivrez.fr/public/posts/img.6ae384408ea8f.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.166996,
-          45.976732
-        ]
-      },
-      "properties": {
-        "title": "Place de l'Église",
-        "lat": "45.9767325",
-        "lon": "3.1669962",
-        "type": "BSB"
       }
     },
     {
@@ -161,23 +320,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3.008418,
-          45.536622
-        ]
-      },
-      "properties": {
-        "title": "boite",
-        "lat": "45.5366223",
-        "lon": "3.0084179",
-        "type": "BSB",
-        "picture": "https://delivrez.fr/public/posts/img.6acf35be7a9eb.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           4.809883,
           45.488323
         ]
@@ -189,24 +331,6 @@
         "type": "BSB",
         "observation": "dans le jardin d'enfants",
         "picture": "https://delivrez.fr/public/posts/img.6ac67a0c0af67.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.43277,
-          46.464404
-        ]
-      },
-      "properties": {
-        "title": "Grand' Rue",
-        "lat": "46.4644043",
-        "lon": "3.4327697",
-        "type": "BSB",
-        "observation": "sous porche près de l'église",
-        "picture": "https://delivrez.fr/public/posts/img.6ac26473b5ed3.png"
       }
     },
     {

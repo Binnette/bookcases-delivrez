@@ -6,6 +6,57 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          6.310042,
+          43.235842
+        ]
+      },
+      "properties": {
+        "title": "devant l'église",
+        "lat": "43.2358417",
+        "lon": "6.3100417",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6af6fa5e61e72.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.515882,
+          43.938839
+        ]
+      },
+      "properties": {
+        "title": "Rue Pasteur",
+        "lat": "43.9388387",
+        "lon": "7.5158823",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6af2fbc0ec88f.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.374083,
+          44.516532
+        ]
+      },
+      "properties": {
+        "title": "rue des chardonnerets",
+        "lat": "44.5165325",
+        "lon": "6.3740833",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6ae600b72b5f9.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.695233,
           43.167808
         ]

@@ -6,6 +6,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          0.750806,
+          45.293741
+        ]
+      },
+      "properties": {
+        "title": "Place du 11 Novembre 1918",
+        "lat": "45.2937409",
+        "lon": "0.7508062",
+        "type": "DSB",
+        "observation": "Alimentation générale / Taxi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.67666,
           45.420262
         ]

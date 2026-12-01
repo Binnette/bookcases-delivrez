@@ -1,6 +1,6 @@
 # bookcases-delivrez
 
-**Data last updated on: 2026-11-01**
+**Data last updated on: 2026-12-01**
 
 Public bookcases extracted from delivrez.fr
 

@@ -6,6 +6,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.041174,
+          48.77875
+        ]
+      },
+      "properties": {
+        "title": "Place Paul Claudel",
+        "lat": "48.7787495",
+        "lon": "2.0411739",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6b03e2b271468.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.050615,
+          48.774587
+        ]
+      },
+      "properties": {
+        "title": "Boulevard Beethoven",
+        "lat": "48.7745872",
+        "lon": "2.0506146",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6aff35a9a0c9c.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.485475,
+          48.566194
+        ]
+      },
+      "properties": {
+        "title": "Rue Gabrielle d'Estrées",
+        "lat": "48.5661944",
+        "lon": "2.485475",
+        "type": "BSB",
+        "observation": "Dans une cabine téléphonique anglaise",
+        "picture": "https://delivrez.fr/public/posts/img.6afc6e88abdf4.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.321148,
+          48.342276
+        ]
+      },
+      "properties": {
+        "title": "Rue Michel de L Hôpital",
+        "lat": "48.3422762",
+        "lon": "2.3211479",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6af894876fd6a.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.389603,
           48.873739
         ]

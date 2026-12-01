@@ -6,6 +6,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.227212,
+          50.544535
+        ]
+      },
+      "properties": {
+        "title": "Boite à livres",
+        "lat": "50.5445347",
+        "lon": "5.2272124",
+        "type": "BSB",
+        "observation": "In the artistic Center",
+        "picture": "https://delivrez.fr/public/posts/img.6a9864e59766c.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.56447,
+          46.766255
+        ]
+      },
+      "properties": {
+        "title": "Rue du Moulin",
+        "lat": "46.7662554",
+        "lon": "6.5644702",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6aa67ee6d6f3e.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.211227,
+          50.675302
+        ]
+      },
+      "properties": {
+        "title": "Geer Library",
+        "lat": "50.6753017",
+        "lon": "5.2112267",
+        "type": "BSB",
+        "picture": "https://delivrez.fr/public/posts/img.6af475e08b41e.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.432993,
           51.908807
         ]
@@ -179,23 +231,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6.56447,
-          46.766255
-        ]
-      },
-      "properties": {
-        "title": "Rue du Moulin",
-        "lat": "46.7662554",
-        "lon": "6.5644702",
-        "type": "BSB",
-        "picture": "https://delivrez.fr/public/posts/img.6aa67ee61e3f6.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           5.222111,
           50.536978
         ]
@@ -207,24 +242,6 @@
         "type": "BSB",
         "observation": "Inside the Sport hall",
         "picture": "https://delivrez.fr/public/posts/img.6a9862eac8327.png"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.227249,
-          50.544676
-        ]
-      },
-      "properties": {
-        "title": "Boite à livres",
-        "lat": "50.5446763",
-        "lon": "5.2272489",
-        "type": "BSB",
-        "observation": "In the artistic Center",
-        "picture": "https://delivrez.fr/public/posts/img.6a98649c95bff.png"
       }
     },
     {
